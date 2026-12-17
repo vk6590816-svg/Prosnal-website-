@@ -1,4 +1,109 @@
 
-<img src="profile.jpg"
-     alt="Vineet Profile Photo"
-     class="profile">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vineet Kushwaha | Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial;background:#080d19;color:white;line-height:1.7}
+nav{position:sticky;top:0;background:#101a2c;padding:18px;text-align:center;z-index:10}
+.logo{color:#00d9ff;font-size:24px;font-weight:bold;margin-bottom:8px}
+nav a{color:white;text-decoration:none;margin:7px;font-size:13px}
+.hero{background:linear-gradient(135deg,#102448,#183c70);padding:65px 20px;text-align:center}
+.profile{width:190px;height:190px;border-radius:50%;border:5px solid #00d9ff;object-fit:cover;box-shadow:0 0 25px #00d9ff}
+h1{font-size:36px;margin:20px 0}
+h1 span,h2{color:#00d9ff}
+p{color:#d5dfef;margin:12px 0}
+.btn{display:inline-block;background:#00d9ff;color:#08111e;padding:12px 25px;border-radius:30px;text-decoration:none;font-weight:bold;margin:12px 5px}
+section{padding:55px 20px;text-align:center}
+h2{font-size:29px;margin-bottom:20px}
+.card{max-width:750px;margin:15px auto;padding:25px;background:#121e34;border:1px solid #294565;border-radius:18px}
+.skills,.projects{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.skill,.project{background:#172b4d;border:1px solid #294565;padding:15px 20px;border-radius:14px}
+.skill{color:#00d9ff}
+.project{max-width:250px}
+.btn:hover{transform:translateY(-3px)}
+footer{background:#101a2c;text-align:center;padding:25px}
+@media(max-width:500px){h1{font-size:29px}nav a{font-size:12px;margin:4px}.profile{width:165px;height:165px}}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">VINEET.</div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header class="hero" id="home">
+<img src="profile.jpg" class="profile" alt="Vineet Profile Photo">
+<h1>Hello, I'm <span>Vineet Kushwaha</span></h1>
+<p>Student | Learner | Technology Enthusiast</p>
+<p>Welcome to my personal website. I love learning new things and technology.</p>
+<a href="#about" class="btn">Explore More</a>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+<p>Hello! My name is Vineet Kushwaha.</p>
+<p>I enjoy learning new things, technology and creativity.</p>
+<p>This is my personal portfolio website.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+<div class="skills">
+<div class="skill">Learning</div>
+<div class="skill">Creativity</div>
+<div class="skill">Technology</div>
+<div class="skill">Communication</div>
+<div class="skill">HTML</div>
+<div class="skill">Web Design</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>My Projects</h2>
+<div class="projects">
+<div class="project">
+<h3>My Website</h3>
+<p>My first personal website.</p>
+</div>
+<div class="project">
+<h3>My Portfolio</h3>
+<p>My personal online portfolio.</p>
+</div>
+</div>
+</section>
+
+<section id="goals">
+<h2>My Goals</h2>
+<div class="card">
+<p>I want to learn coding, build creative projects and achieve my dreams.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<div class="card">
+<p>Thank you for visiting my website!</p>
+<a href="https://www.instagram.com/" class="btn">Instagram</a>
+<a href="https://www.whatsapp.com/" class="btn">WhatsApp</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Vineet Kushwaha</p>
+<p>Made with ❤️ and HTML</p>
+</footer>
+
+</body>
+</html>
+
