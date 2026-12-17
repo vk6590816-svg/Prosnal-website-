@@ -4,106 +4,410 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vineet Kushwaha | Portfolio</title>
+<title>Vineet Kushwaha | Personal Website</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Arial;background:#080d19;color:white;line-height:1.7}
-nav{position:sticky;top:0;background:#101a2c;padding:18px;text-align:center;z-index:10}
-.logo{color:#00d9ff;font-size:24px;font-weight:bold;margin-bottom:8px}
-nav a{color:white;text-decoration:none;margin:7px;font-size:13px}
-.hero{background:linear-gradient(135deg,#102448,#183c70);padding:65px 20px;text-align:center}
-.profile{width:190px;height:190px;border-radius:50%;border:5px solid #00d9ff;object-fit:cover;box-shadow:0 0 25px #00d9ff}
-h1{font-size:36px;margin:20px 0}
-h1 span,h2{color:#00d9ff}
-p{color:#d5dfef;margin:12px 0}
-.btn{display:inline-block;background:#00d9ff;color:#08111e;padding:12px 25px;border-radius:30px;text-decoration:none;font-weight:bold;margin:12px 5px}
-section{padding:55px 20px;text-align:center}
-h2{font-size:29px;margin-bottom:20px}
-.card{max-width:750px;margin:15px auto;padding:25px;background:#121e34;border:1px solid #294565;border-radius:18px}
-.skills,.projects{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.skill,.project{background:#172b4d;border:1px solid #294565;padding:15px 20px;border-radius:14px}
-.skill{color:#00d9ff}
-.project{max-width:250px}
-.btn:hover{transform:translateY(-3px)}
-footer{background:#101a2c;text-align:center;padding:25px}
-@media(max-width:500px){h1{font-size:29px}nav a{font-size:12px;margin:4px}.profile{width:165px;height:165px}}
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ scroll-behavior:smooth;
+}
+
+body{
+ font-family:Arial,sans-serif;
+ background:#07111f;
+ color:white;
+}
+
+header{
+ position:fixed;
+ top:0;
+ width:100%;
+ padding:18px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ background:rgba(7,17,31,.95);
+ border-bottom:1px solid #16334b;
+ z-index:1000;
+}
+
+.logo{
+ font-size:23px;
+ font-weight:bold;
+ color:#00d9ff;
+}
+
+nav a{
+ color:white;
+ text-decoration:none;
+ margin-left:18px;
+ font-size:14px;
+}
+
+nav a:hover{
+ color:#00d9ff;
+}
+
+section{
+ padding:100px 8%;
+ min-height:80vh;
+}
+
+.home{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:40px;
+ flex-wrap:wrap;
+ padding-top:140px;
+}
+
+.home-content{
+ flex:1;
+ min-width:260px;
+}
+
+.home h1{
+ font-size:clamp(35px,6vw,55px);
+ margin:15px 0;
+}
+
+.home h1 span{
+ color:#00d9ff;
+}
+
+.home p{
+ color:#b8c8d8;
+ line-height:1.8;
+ font-size:16px;
+}
+
+.profile{
+ width:260px;
+ height:260px;
+ border-radius:50%;
+ border:5px solid #00d9ff;
+ object-fit:cover;
+ box-shadow:0 0 35px #00d9ff66;
+}
+
+.btn{
+ display:inline-block;
+ margin-top:25px;
+ padding:13px 25px;
+ background:#00d9ff;
+ color:#07111f;
+ text-decoration:none;
+ font-weight:bold;
+ border-radius:30px;
+ transition:.3s;
+}
+
+.btn:hover{
+ transform:translateY(-4px);
+ box-shadow:0 0 20px #00d9ff;
+}
+
+.heading{
+ text-align:center;
+ font-size:35px;
+ margin-bottom:45px;
+}
+
+.heading span{
+ color:#00d9ff;
+}
+
+.about{
+ background:#0b192a;
+}
+
+.about-content{
+ max-width:800px;
+ margin:auto;
+ text-align:center;
+ line-height:2;
+ color:#c4d3e0;
+ font-size:17px;
+}
+
+.skills-grid,.projects-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:22px;
+}
+
+.card{
+ background:#10243a;
+ border:1px solid #1a405b;
+ border-radius:15px;
+ padding:28px;
+ text-align:center;
+ transition:.3s;
+}
+
+.card:hover{
+ transform:translateY(-8px);
+ border-color:#00d9ff;
+ box-shadow:0 0 20px #00d9ff22;
+}
+
+.card h3{
+ color:#00d9ff;
+ margin-bottom:15px;
+}
+
+.card p{
+ color:#c1cedb;
+ line-height:1.7;
+}
+
+.goal{
+ background:#0b192a;
+ text-align:center;
+}
+
+.goal p{
+ max-width:750px;
+ margin:auto;
+ color:#c4d3e0;
+ line-height:2;
+ font-size:17px;
+}
+
+.contact{
+ text-align:center;
+}
+
+.contact p{
+ color:#c4d3e0;
+ line-height:2;
+}
+
+.social{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:15px;
+ margin-top:25px;
+}
+
+.social a{
+ padding:14px 25px;
+ border-radius:30px;
+ background:#00d9ff;
+ color:#07111f;
+ font-weight:bold;
+ text-decoration:none;
+ transition:.3s;
+}
+
+.social a:hover{
+ transform:scale(1.07);
+}
+
+footer{
+ text-align:center;
+ padding:25px;
+ background:#040b14;
+ color:#91a8ba;
+}
+
+@media(max-width:650px){
+ header{
+  padding:15px 4%;
+  flex-direction:column;
+  gap:13px;
+ }
+ nav{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+ }
+ nav a{
+  margin:0;
+  font-size:12px;
+ }
+ section{
+  padding:90px 6%;
+ }
+ .home{
+  text-align:center;
+  justify-content:center;
+ }
+ .profile{
+  width:210px;
+  height:210px;
+ }
+}
 </style>
 </head>
+
 <body>
 
-<nav>
-<div class="logo">VINEET.</div>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</nav>
+<header>
+ <div class="logo">VINEET.</div>
 
-<header class="hero" id="home">
-<img src="profile.jpg" class="profile" alt="Vineet Profile Photo">
-<h1>Hello, I'm <span>Vineet Kushwaha</span></h1>
-<p>Student | Learner | Technology Enthusiast</p>
-<p>Welcome to my personal website. I love learning new things and technology.</p>
-<a href="#about" class="btn">Explore More</a>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+ </nav>
 </header>
 
-<section id="about">
-<h2>About Me</h2>
-<div class="card">
-<p>Hello! My name is Vineet Kushwaha.</p>
-<p>I enjoy learning new things, technology and creativity.</p>
-<p>This is my personal portfolio website.</p>
-</div>
+<!-- HOME SECTION -->
+<section class="home" id="home">
+
+ <div class="home-content">
+  <p>WELCOME TO MY PERSONAL WEBSITE</p>
+
+  <h1>Hi, I'm <span>Vineet Kushwaha</span></h1>
+
+  <p>
+   Welcome to my personal website.
+   I am passionate about learning new things,
+   technology, creativity and building my future.
+  </p>
+
+  <a href="#about" class="btn">Explore More</a>
+ </div>
+
+ <div>
+  <img src="profile.jpg"
+       alt="Vineet Kushwaha Profile"
+       class="profile">
+ </div>
+
 </section>
 
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+
+ <h2 class="heading">About <span>Me</span></h2>
+
+ <div class="about-content">
+  <p>
+   Hello! My name is Vineet Kushwaha.
+   This is my personal website where you
+   can learn more about me, my interests,
+   my skills and my goals.
+
+   I believe in learning, creativity,
+   hard work and continuous improvement.
+   My aim is to develop new skills
+   and create something meaningful.
+  </p>
+ </div>
+
+</section>
+
+<!-- SKILLS SECTION -->
 <section id="skills">
-<h2>My Skills</h2>
-<div class="skills">
-<div class="skill">Learning</div>
-<div class="skill">Creativity</div>
-<div class="skill">Technology</div>
-<div class="skill">Communication</div>
-<div class="skill">HTML</div>
-<div class="skill">Web Design</div>
-</div>
+
+ <h2 class="heading">My <span>Skills</span></h2>
+
+ <div class="skills-grid">
+
+  <div class="card">
+   <h3>💻 Technology</h3>
+   <p>Learning about computers, websites and technology.</p>
+  </div>
+
+  <div class="card">
+   <h3>🌐 Web Development</h3>
+   <p>Exploring HTML, CSS and website development.</p>
+  </div>
+
+  <div class="card">
+   <h3>🎨 Creativity</h3>
+   <p>Creative ideas, designing and new projects.</p>
+  </div>
+
+  <div class="card">
+   <h3>📚 Learning</h3>
+   <p>Always interested in learning new things.</p>
+  </div>
+
+ </div>
+
 </section>
 
-<section id="projects">
-<h2>My Projects</h2>
-<div class="projects">
-<div class="project">
-<h3>My Website</h3>
-<p>My first personal website.</p>
-</div>
-<div class="project">
-<h3>My Portfolio</h3>
-<p>My personal online portfolio.</p>
-</div>
-</div>
+<!-- PROJECTS SECTION -->
+<section class="about" id="projects">
+
+ <h2 class="heading">My <span>Projects</span></h2>
+
+ <div class="projects-grid">
+
+  <div class="card">
+   <h3>🌐 Personal Website</h3>
+   <p>My own professional personal website.</p>
+  </div>
+
+  <div class="card">
+   <h3>💡 New Ideas</h3>
+   <p>Working on creative ideas and digital projects.</p>
+  </div>
+
+  <div class="card">
+   <h3>🚀 Future Projects</h3>
+   <p>More exciting projects coming soon.</p>
+  </div>
+
+ </div>
+
 </section>
 
-<section id="goals">
-<h2>My Goals</h2>
-<div class="card">
-<p>I want to learn coding, build creative projects and achieve my dreams.</p>
-</div>
+<!-- GOALS SECTION -->
+<section class="goal" id="goals">
+
+ <h2 class="heading">My <span>Goals</span></h2>
+
+ <p>
+  My goal is to keep learning, improve my
+  knowledge, develop new skills and build
+  a successful future. I want to use
+  technology and creativity to make
+  something valuable.
+ </p>
+
 </section>
 
-<section id="contact">
-<h2>Contact Me</h2>
-<div class="card">
-<p>Thank you for visiting my website!</p>
-<a href="https://www.instagram.com/" class="btn">Instagram</a>
-<a href="https://www.whatsapp.com/" class="btn">WhatsApp</a>
-</div>
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+
+ <h2 class="heading">Contact <span>Me</span></h2>
+
+ <p>
+  Thanks for visiting my personal website.
+  Connect with me through social media.
+ </p>
+
+ <div class="social">
+
+  <!-- Replace with your Instagram username -->
+  <a href="https://www.instagram.com/YOUR_USERNAME/"
+     target="_blank">Instagram</a>
+
+  <!-- Replace with your WhatsApp number -->
+  <a href="https://wa.me/91XXXXXXXXXX"
+     target="_blank">WhatsApp</a>
+
+  <a href="mailto:YOUR_EMAIL@gmail.com">Email Me</a>
+
+ </div>
+
 </section>
 
 <footer>
-<p>© 2026 Vineet Kushwaha</p>
-<p>Made with ❤️ and HTML</p>
+ <p>© 2026 Vineet Kushwaha. All Rights Reserved.</p>
+ <p>Designed with ❤️ by Vineet Kushwaha</p>
 </footer>
 
 </body>
 </html>
-
